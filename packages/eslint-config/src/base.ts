@@ -49,9 +49,11 @@ export const base: Config[] = defineConfig(
       'unicorn/no-array-callback-reference': 'off',
       'unicorn/no-array-for-each': 'off',
       'unicorn/no-array-reduce': 'off',
+      'unicorn/no-asterisk-prefix-in-documentation-comments': 'off',
       'unicorn/no-null': 'off',
       'unicorn/prefer-switch': 'off',
       'unicorn/prevent-abbreviations': ['error', preventAbbreviationsConfig],
+      'unicorn/single-line-block-comment-style': ['error', 'single-line'],
     },
   },
 
