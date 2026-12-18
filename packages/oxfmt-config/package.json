@@ -1,0 +1,39 @@
+{
+  "name": "@davidwarrington/oxfmt-config",
+  "version": "1.0.0",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/davidwarrington/tool-configs.git",
+    "directory": "packages/oxfmt-config"
+  },
+  "bugs": {
+    "url": "https://github.com/davidwarrington/tool-configs/issues"
+  },
+  "keywords": [
+    "oxfmt",
+    "oxfmtrc"
+  ],
+  "files": [
+    "index.d.ts",
+    "index.js"
+  ],
+  "scripts": {
+    "build": "rm -f index.d.ts && tsup",
+    "prepublishOnly": "pnpm build"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.85.0",
+    "tsup": "^9.0.0"
+  },
+  "peerDependencies": {
+    "oxfmt": ">=0.85.0"
+  }
+}

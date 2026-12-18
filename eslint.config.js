@@ -6,6 +6,6 @@ import { defineConfig } from 'eslint/config';
 export default defineConfig(...typescript, {
   ignores: [
     '**/dist',
-    'packages/{commitlint,eslint,prettier,stylelint}-config/**/index.d.ts',
+    'packages/{commitlint,eslint,oxfmt,oxlint,prettier,stylelint}-config/**/index.d.ts',
   ],
 });
