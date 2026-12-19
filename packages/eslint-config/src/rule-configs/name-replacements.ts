@@ -1,4 +1,4 @@
-export const preventAbbreviationsConfig = {
+export const nameReplacementsConfig = {
   replacements: {
     args: false,
     db: false,
