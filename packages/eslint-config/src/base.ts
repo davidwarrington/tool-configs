@@ -3,7 +3,7 @@ import js from '@eslint/js';
 import { defineConfig } from 'eslint/config';
 import { importX } from 'eslint-plugin-import-x';
 import unicorn from 'eslint-plugin-unicorn';
-import { preventAbbreviationsConfig } from './rule-configs/prevent-abbreviations';
+import { nameReplacementsConfig } from './rule-configs/name-replacements';
 
 export const base: Config[] = defineConfig(
   js.configs.recommended,
@@ -52,7 +52,7 @@ export const base: Config[] = defineConfig(
       'unicorn/no-asterisk-prefix-in-documentation-comments': 'off',
       'unicorn/no-null': 'off',
       'unicorn/prefer-switch': 'off',
-      'unicorn/prevent-abbreviations': ['error', preventAbbreviationsConfig],
+      'unicorn/name-replacements': ['error', nameReplacementsConfig],
       'unicorn/single-line-block-comment-style': ['error', 'single-line'],
     },
   },
