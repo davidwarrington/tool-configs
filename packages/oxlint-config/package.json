@@ -1,0 +1,39 @@
+{
+  "name": "@davidwarrington/oxlint-config",
+  "version": "1.0.0",
+  "keywords": [
+    "oxlint",
+    "oxlintrc"
+  ],
+  "bugs": {
+    "url": "https://github.com/davidwarrington/tool-configs/issues"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/davidwarrington/tool-configs.git",
+    "directory": "packages/oxlint-config"
+  },
+  "files": [
+    "index.d.ts",
+    "index.js"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "scripts": {
+    "build": "rm -f index.d.ts && tsup",
+    "prepublishOnly": "pnpm build"
+  },
+  "devDependencies": {
+    "oxlint": "^1.100.0",
+    "tsup": "^9.0.0"
+  },
+  "peerDependencies": {
+    "oxlint": "^1.100.0"
+  }
+}

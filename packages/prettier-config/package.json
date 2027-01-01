@@ -1,6 +1,24 @@
 {
   "name": "@davidwarrington/prettier-config",
   "version": "2.2.12",
+  "keywords": [
+    "prettier",
+    "prettierrc"
+  ],
+  "bugs": {
+    "url": "https://github.com/davidwarrington/tool-configs/issues"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/davidwarrington/tool-configs.git",
+    "directory": "packages/prettier-config"
+  },
+  "files": [
+    "**/*.d.ts",
+    "**/*.js"
+  ],
+  "type": "module",
   "exports": {
     ".": {
       "types": "./index.d.ts",
@@ -15,24 +33,6 @@
       "default": "./utils/index.js"
     }
   },
-  "type": "module",
-  "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/davidwarrington/tool-configs.git",
-    "directory": "packages/prettier-config"
-  },
-  "bugs": {
-    "url": "https://github.com/davidwarrington/tool-configs/issues"
-  },
-  "keywords": [
-    "prettier",
-    "prettierrc"
-  ],
-  "files": [
-    "**/*.d.ts",
-    "**/*.js"
-  ],
   "scripts": {
     "build": "rm -f index.d.ts **/index.d.ts && tsup",
     "prepublishOnly": "pnpm build"
