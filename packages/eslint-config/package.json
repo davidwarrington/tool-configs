@@ -1,6 +1,23 @@
 {
   "name": "@davidwarrington/eslint-config",
   "version": "2.7.7",
+  "keywords": [
+    "eslint",
+    "eslintrc"
+  ],
+  "bugs": {
+    "url": "https://github.com/davidwarrington/tool-configs/issues"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/davidwarrington/tool-configs.git",
+    "directory": "packages/eslint-config"
+  },
+  "files": [
+    "dist/*"
+  ],
+  "type": "module",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -11,23 +28,6 @@
       "default": "./dist/rule-configs/*.js"
     }
   },
-  "type": "module",
-  "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/davidwarrington/tool-configs.git",
-    "directory": "packages/eslint-config"
-  },
-  "bugs": {
-    "url": "https://github.com/davidwarrington/tool-configs/issues"
-  },
-  "keywords": [
-    "eslint",
-    "eslintrc"
-  ],
-  "files": [
-    "dist/*"
-  ],
   "scripts": {
     "build": "tsup",
     "prepublishOnly": "pnpm build"

@@ -1,8 +1,8 @@
 import type { ConfigObject as Config } from '@eslint/core';
 import js from '@eslint/js';
-import { defineConfig } from 'eslint/config';
 import { importX } from 'eslint-plugin-import-x';
 import unicorn from 'eslint-plugin-unicorn';
+import { defineConfig } from 'eslint/config';
 import { nameReplacementsConfig } from './rule-configs/name-replacements';
 
 export const base: Config[] = defineConfig(

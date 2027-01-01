@@ -1,30 +1,28 @@
 {
   "name": "@davidwarrington/tool-configs",
   "version": "1.0.0",
+  "private": true,
   "license": "MIT",
   "repository": "git@github.com:davidwarrington/tool-configs",
-  "private": true,
   "type": "module",
   "scripts": {
-    "format": "prettier --write .",
-    "lint": "eslint .",
+    "format": "oxfmt --write .",
+    "lint": "oxlint .",
     "prepare": "husky"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@davidwarrington/commitlint-config": "workspace:*",
-    "@davidwarrington/eslint-config": "workspace:*",
-    "@davidwarrington/prettier-config": "workspace:*",
-    "eslint": "^10.17.0",
+    "@davidwarrington/oxfmt-config": "workspace:*",
+    "@davidwarrington/oxlint-config": "workspace:*",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.1",
-    "prettier": "^3.10.3",
-    "typescript": "^6.0.3",
-    "typescript-eslint": "^8.79.0"
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0"
   },
   "lint-staged": {
-    "*": "prettier --ignore-unknown --check",
-    "*.js": "eslint"
+    "*": "oxfmt --check --no-error-on-unmatched-pattern",
+    "*.{js,ts}": "oxlint"
   },
   "packageManager": "pnpm@12.31.0"
 }

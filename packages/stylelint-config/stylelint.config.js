@@ -14,8 +14,7 @@ const config = {
       customPropertyPattern,
       {
         /** @param {string} name */
-        message: name =>
-          `Expected custom media query name "${name}" to be kebab-case`,
+        message: name => `Expected custom media query name "${name}" to be kebab-case`,
       },
     ],
     'declaration-block-no-redundant-longhand-properties': null,
