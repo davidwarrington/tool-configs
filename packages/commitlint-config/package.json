@@ -1,6 +1,6 @@
 {
   "name": "@davidwarrington/commitlint-config",
-  "version": "2.1.16",
+  "version": "2.1.17",
   "exports": {
     ".": {
       "types": "./index.d.ts",
