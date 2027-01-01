@@ -21,18 +21,7 @@ export const base: Config[] = defineConfig(
             order: 'asc',
             orderImportKind: 'asc',
           },
-          groups: [
-            'builtin',
-            /**
-             * @note I _think_ I only use "internal" imports for packages in monorepos,
-             * in which case I want them to be grouped alongside external imports
-             */
-            ['external', 'internal'],
-            'parent',
-            'sibling',
-            'index',
-            'object',
-          ],
+          groups: ['builtin', 'external', 'internal', 'parent', 'sibling', 'index', 'object'],
           named: {
             enabled: true,
             types: 'types-last',
