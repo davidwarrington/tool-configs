@@ -30,14 +30,14 @@
     "prepublishOnly": "pnpm build"
   },
   "dependencies": {
-    "@commitlint/config-conventional": "^21.2.4"
+    "@commitlint/config-conventional": "^21.3.0"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/types": "^21.2.3",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/types": "^21.3.0",
     "tsup": "^9.0.0"
   },
   "peerDependencies": {
-    "@commitlint/cli": "^21.2.4"
+    "@commitlint/cli": "^21.3.0"
   }
 }

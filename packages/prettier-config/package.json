@@ -38,13 +38,13 @@
     "prepublishOnly": "pnpm build"
   },
   "dependencies": {
-    "prettier-plugin-sort-json": "^4.2.0"
+    "prettier-plugin-sort-json": "^4.3.0"
   },
   "devDependencies": {
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.3",
     "tsup": "^9.0.0"
   },
   "peerDependencies": {
-    "prettier": "^3.9.10"
+    "prettier": "^3.10.3"
   }
 }
