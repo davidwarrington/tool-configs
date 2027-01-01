@@ -9,7 +9,8 @@ export default defineConfig({
   sortImports: {
     groups: [
       'builtin',
-      ['external', 'internal', 'subpath'],
+      'external',
+      ['internal', 'subpath'],
       'parent',
       'sibling',
       'index',
